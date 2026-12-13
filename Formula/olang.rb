@@ -7,27 +7,27 @@ class Olang < Formula
   desc "Dynamically typed functional language with a tiered interpreter/VM/JIT runtime"
   homepage "https://github.com/ooyeku/olang"
   license "MIT"
-  version "1.1.2"
+  version "1.1.3"
 
   on_macos do
     on_arm do
       url "https://github.com/ooyeku/olang/releases/download/v#{version}/olang-#{version}-macos-arm64.tar.gz"
-      sha256 "539b1deb3e5ad8cba5f884d862f7a90b85c799145d3e35a6c5dd8c75a0732f3b"
+      sha256 "33cce08d689692d5771f7a12cdfaaf2e3a1568af5d8260d96c3faec01e489884"
     end
     on_intel do
       url "https://github.com/ooyeku/olang/releases/download/v#{version}/olang-#{version}-macos-x64.tar.gz"
-      sha256 "353d2e663421c78acdca38c5bbab337393e0e5edb359c623b74a1b3964c6c247"
+      sha256 "bec76dafd2855f89930f3a5794069ebdb082a6d3790b5980e66ea938be54e62a"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/ooyeku/olang/releases/download/v#{version}/olang-#{version}-linux-arm64.tar.gz"
-      sha256 "944b0d2376d0f1a67be74235d4d22f2866a1b17572fdff0c3c006deb540e2aed"
+      sha256 "9011bb22ca35bce34d99b15acd94b02113c3a9b5f7c993b88993b679e5caf89a"
     end
     on_intel do
       url "https://github.com/ooyeku/olang/releases/download/v#{version}/olang-#{version}-linux-x64.tar.gz"
-      sha256 "ddc1a46cfbe89d39b378e35def1ef407c8476a89f314b280674671cd058fba68"
+      sha256 "494b7031b24a0d09e70a4f73c8e234ef3dbc7fb053a132f12a43c0924967a9fd"
     end
   end
 
