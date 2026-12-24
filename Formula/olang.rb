@@ -1,6 +1,6 @@
 # Homebrew formula for olang, generated from dist/homebrew/olang.rb.tmpl
-# in the olang repo by the release workflow's `homebrew` job (version
-# and checksums from the release's SHA256SUMS), and pushed to
+# in the olang repo by `tools/release-mac.sh homebrew` (version and
+# checksums from the release's SHA256SUMS), and pushed to
 # Formula/olang.rb in the ooyeku/homebrew-olang tap. Edit the template,
 # never the tap copy; the next release propagates it.
 class Olang < Formula
@@ -12,11 +12,11 @@ class Olang < Formula
   on_macos do
     on_arm do
       url "https://github.com/open-lang/olang/releases/download/v#{version}/olang-#{version}-macos-arm64.tar.gz"
-      sha256 "ed7b365b0a7034573f329d20838af181f6f1c41539a134e8be127fa7ce785432"
+      sha256 "9bbab0bc94159b04c69ec54510056706929ea7d9d724d37eb17f84f841020a74"
     end
     on_intel do
       url "https://github.com/open-lang/olang/releases/download/v#{version}/olang-#{version}-macos-x64.tar.gz"
-      sha256 "ff48b5e6df28faac420aadc6a8984e93096f9342af31854e627cb2a4d119ff19"
+      sha256 "f15c17ec31062e7545c8a8f1a5514fa07d54459023ad036d2ab7626807106ad7"
     end
   end
 
