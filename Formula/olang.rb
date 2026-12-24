@@ -5,29 +5,29 @@
 # never the tap copy; the next release propagates it.
 class Olang < Formula
   desc "Dynamically typed functional language with a tiered interpreter/VM/JIT runtime"
-  homepage "https://github.com/ooyeku/olang"
+  homepage "https://github.com/open-lang/olang"
   license "MIT"
-  version "1.1.3"
+  version "1.2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/ooyeku/olang/releases/download/v#{version}/olang-#{version}-macos-arm64.tar.gz"
-      sha256 "33cce08d689692d5771f7a12cdfaaf2e3a1568af5d8260d96c3faec01e489884"
+      url "https://github.com/open-lang/olang/releases/download/v#{version}/olang-#{version}-macos-arm64.tar.gz"
+      sha256 "ed7b365b0a7034573f329d20838af181f6f1c41539a134e8be127fa7ce785432"
     end
     on_intel do
-      url "https://github.com/ooyeku/olang/releases/download/v#{version}/olang-#{version}-macos-x64.tar.gz"
-      sha256 "bec76dafd2855f89930f3a5794069ebdb082a6d3790b5980e66ea938be54e62a"
+      url "https://github.com/open-lang/olang/releases/download/v#{version}/olang-#{version}-macos-x64.tar.gz"
+      sha256 "ff48b5e6df28faac420aadc6a8984e93096f9342af31854e627cb2a4d119ff19"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ooyeku/olang/releases/download/v#{version}/olang-#{version}-linux-arm64.tar.gz"
-      sha256 "9011bb22ca35bce34d99b15acd94b02113c3a9b5f7c993b88993b679e5caf89a"
+      url "https://github.com/open-lang/olang/releases/download/v#{version}/olang-#{version}-linux-arm64.tar.gz"
+      sha256 "5eb222195cd48e6e177f3744b5cd17033ee8c057c5900a8fa513a33e2cd40bdb"
     end
     on_intel do
-      url "https://github.com/ooyeku/olang/releases/download/v#{version}/olang-#{version}-linux-x64.tar.gz"
-      sha256 "494b7031b24a0d09e70a4f73c8e234ef3dbc7fb053a132f12a43c0924967a9fd"
+      url "https://github.com/open-lang/olang/releases/download/v#{version}/olang-#{version}-linux-x64.tar.gz"
+      sha256 "3940426d24c4a9cc898d26c97fa2d7ce3b4c6b0ce1e6c97e9244d4bbf68bb1dc"
     end
   end
 
