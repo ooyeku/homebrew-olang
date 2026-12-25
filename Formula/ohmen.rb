@@ -3,9 +3,9 @@
 class Ohmen < Formula
   desc "Terminal dashboard for news, markets, notes and to-dos"
   homepage "https://github.com/ooyeku/ohmen"
-  url "https://github.com/ooyeku/ohmen/releases/download/v0.3.3/ohmen-0.3.3-macos-arm64.tar.gz"
-  version "0.3.3"
-  sha256 "b4518acc059fdf5f8ee73146a84a81f6624898e2a11964b00d19e3c882754ea2"
+  url "https://github.com/ooyeku/ohmen/releases/download/v0.4.0/ohmen-0.4.0-macos-arm64.tar.gz"
+  version "0.4.0"
+  sha256 "71541c5ad832a7259c11b8f1495dd99ea67a7e95d10d2dac09cf2d1c57739893"
   license "MIT"
 
   on_macos do
@@ -16,8 +16,8 @@ class Ohmen < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/ooyeku/ohmen/releases/download/v0.3.3/ohmen-0.3.3-linux-x64.tar.gz"
-      sha256 "52151f79dc06befecfd419fe85c02bfc6b186f00bf98ec04b05e734899b9eacb"
+      url "https://github.com/ooyeku/ohmen/releases/download/v0.4.0/ohmen-0.4.0-linux-x64.tar.gz"
+      sha256 "2d644dc58153ddbca2c64c63c4e96491db9704648eca95095d2b7e607a6b0b30"
     end
   end
 
