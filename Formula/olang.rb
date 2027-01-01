@@ -7,27 +7,27 @@ class Olang < Formula
   desc "Dynamically typed functional language with a tiered interpreter/VM/JIT runtime"
   homepage "https://github.com/open-lang/olang"
   license "MIT"
-  version "1.2.3"
+  version "1.3.0"
 
   on_macos do
     on_arm do
       url "https://github.com/open-lang/olang/releases/download/v#{version}/olang-#{version}-macos-arm64.tar.gz"
-      sha256 "63c650891ff681249b10a7870360b5c7e4eb3806faa296d5c7749adde648e963"
+      sha256 "3dbe1d4008736e779b2287ca2df7ef4570855c0c88b6281c433146452f7d0f25"
     end
     on_intel do
       url "https://github.com/open-lang/olang/releases/download/v#{version}/olang-#{version}-macos-x64.tar.gz"
-      sha256 "96bdd4fbc61ad0bc782d38ef78bbca803e1ca7d54807e0483513ef14e34d81d2"
+      sha256 "58a891e5d641de1f0aada30a1aac2e034334a61809265890c52032071164e9e5"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/open-lang/olang/releases/download/v#{version}/olang-#{version}-linux-arm64.tar.gz"
-      sha256 "da890674f8939f6bb77316f195769740e299af3f72d2d688e5fecabd6517187a"
+      sha256 "b05fa136afff3838d234439765d35c459c3cd1ea1a50be787d3e8e013b135300"
     end
     on_intel do
       url "https://github.com/open-lang/olang/releases/download/v#{version}/olang-#{version}-linux-x64.tar.gz"
-      sha256 "7104838975166c38a9279f3868078db18257653a3889fb0b50f824423c68d69c"
+      sha256 "34b1989988a259426f557d802bdc100471bab0c83699fdff8597ed543a8e9393"
     end
   end
 
